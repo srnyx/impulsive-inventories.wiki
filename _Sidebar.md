@@ -5,4 +5,5 @@
 - **[[Home]]**
 - **[[Commands and Permissions]]**
   - [[Commands|Commands and Permissions#commands]]
+      - [[Aliases|Commands and Permissions#aliases]]
   - [[Permissions|Commands and Permissions#permissions]]
